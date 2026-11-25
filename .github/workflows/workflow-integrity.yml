@@ -60,7 +60,7 @@ jobs:
           if [ -d .github/workflows ]; then
             while IFS= read -r f; do
               h="$(sha256sum "$f" | cut -d' ' -f1)"
-              if grep -qxF "$h  $f" "$allow"; then
+              if awk -v h="$h" -v f="$f" 'NF==2 && $1""==h && $2==f {ok=1} END{exit !ok}' "$allow"; then
                 echo "ok           $f"
               else
                 echo "NOT ALLOWED  $f  $h"
