@@ -59,6 +59,7 @@ jobs:
           173e0b3ddbc35585e5518d7937c8a42ea8fde5b6e8fe4b6121603edafa41bdf2  .github/workflows/rust.yml
           21227b99c2e427976db6e4a0c820e1c1c9916e12c944fc3959a936d47912e3b4  .github/workflows/rust.yml
           cf9941408e623d4a4fb2133ba347b4534f4af3ccecedcf9d6efd18ff0bce30fb  .github/workflows/rust.yml
+          57b02655403eb6fa0963f0c1b37e2e47b9465a6c303a0a092cc113ca780111cc  .github/workflows/rust.yml
           ALLOWLIST
           status=0
           if [ -d .github/workflows ]; then
